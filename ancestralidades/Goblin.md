@@ -1,9 +1,9 @@
-﻿# GOBLIN
+# GOBLIN
 
-Goblins são pequenos humanoides facilmente reconhecíveis por seus olhos grandes e orelhas membranosas massivas. Com audição aguçada e visão afiada, eles percebem detalhes tanto a grandes distâncias quanto na escuridão, permitindo que se movam por ambientes menos ideais com facilidade. Suas cores de pele e olhos são incrivelmente variadas, sem nenhum matiz, seja vibrante ou suave, mais dominante que outro. Um goblin típico mede entre 90cm e 1,2m, e cada uma de suas orelhas tem aproximadamente o tamanho de sua cabeça. Goblins são conhecidos por usar posições de orelha para efeitos muito específicos ao se comunicarem não verbalmente. A vida de um goblin é de cerca de 100 anos, e muitos mantêm sua audição e visão aguçadas até a idade avançada.
+Goblins são pequenos humanoides reconhecíveis por seus grandes olhos e enormes orelhas membranosas. Com audição e visão aguçadas, eles percebem detalhes à distância e no escuro, o que facilita o movimento em locais menos propícios. Têm grande variedade de cores de pele e olhos, sem preponderância de um ou outro tom, seja ele sutil ou vibrante. Um goblin típico tem entre 90cm e 1,2m de altura, e cada uma de suas orelhas tem o tamanho da sua cabeça. Goblins são conhecidos por movimentos muito específicos de orelhas ao se comunicar não verbalmente. Goblins vivem cerca de 100 anos, e muitos mantêm sua audição e visão aguçada mesmo em idade avançada.
 
 ## CARACTERÍSTICAS DE ANCESTRALIDADE
 
-***Pé Ligeiro:*** Você ignora desvantagem em Testes de Agilidade.
+***Passo Firme:*** você ignora desvantagem em testes de Agilidade.
 
-***Sentido de Perigo:*** Uma vez por descanso, **marque uma Fadiga** para forçar um adversário a rolar novamente um ataque contra você ou um aliado em alcance Muito Próximo.
+***Cheiro de Perigo:*** uma vez por descanso, **marque 1 Ponto de Fadiga** para forçar um adversário a fazer novamente um teste de ataque contra você ou um aliado **Muito Próximo**.

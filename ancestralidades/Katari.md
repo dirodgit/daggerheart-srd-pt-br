@@ -1,9 +1,9 @@
-﻿# KATARI
+# KATARI
 
-Katari são humanoides felinos com garras retráteis, pupilas fendidas verticalmente e orelhas altas e triangulares. Eles também podem ter dentes caninos pequenos e pontiagudos, pelo macio e bigodes longos que auxiliam sua percepção e navegação. Suas orelhas podem girar quase 180 graus para detectar som, somando-se aos seus sentidos aguçados. Katari podem parecer mais ou menos felinos ou humanoides, com atributos felinos na forma de pelos, bigodes e focinho. Cerca de metade da população katari tem caudas. Sua pele e pelo vêm em uma ampla gama de tons e padrões, incluindo cores sólidas, tons de chita, listras tigradas e uma variedade de manchas, remendos, marmorizados ou faixas. Sua altura varia de cerca de 90cm a 2m, e eles vivem até cerca de 150 anos.
+Kataris são humanoides felinos com garras retráteis, pupilas fendidas verticalmente e orelhas triangulares no topo da cabeça. Eles também podem ter pequenos dentes caninos pontiagudos, pelagem macia e longos bigodes que auxiliam na orientação e percepção. Suas orelhas podem virar quase 180º para captar sons, o que contribui para seus sentidos aguçados. Kataris podem ter uma aparência mais animalesca ou humanoide, com traços felinos como bigodes, focinho e pelos. Metade da população katari tem cauda. Há diversos tons e padrões de pele e pelos, incluindo cores sólidas, malhadas e rajadas, bem como uma variedade de listras, manchas, marcas e padrões. Sua altura média varia entre 1,5m e 1,95m, e eles vivem cerca de 150 anos.
 
 ## CARACTERÍSTICAS DE ANCESTRALIDADE
 
-***Instintos Felinos:*** Quando você faz um Teste de Agilidade, você pode **gastar 2 de Esperança** para rolar novamente seu Dado de Esperança.
+***Instinto Felino:*** ao fazer uma teste de Agilidade, você pode gastar **2 Pontos de Esperança** para rolar seu Dado de Esperança novamente.
 
-***Garras Retráteis:*** Faça um **Teste de Agilidade** para arranhar um alvo em alcance de Melê. Em um sucesso, eles se tornam temporariamente Vulneráveis.
+***Garras Retráteis:*** faça um teste de Agilidade para arranhar um alvo corpo a corpo. Em um sucesso, ele fica temporariamente **Vulnerável**.

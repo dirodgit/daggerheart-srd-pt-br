@@ -1,9 +1,9 @@
-﻿# FUNGRIL
+# FUNGRIL
 
-Fungris assemelham-se a cogumelos humanoides. Eles podem ter uma aparência mais humanoide ou mais fúngica, e vêm em uma variedade de cores, de tons de terra a vermelhos, amarelos, roxos e azuis brilhantes. Fungris exibem uma incrível variedade de corpos, rostos e membros, pois não há uma única forma comum entre eles. Até mesmo suas alturas variam de meros 60cm a impressionantes 2,1m. Embora a vida comum de um fungri seja de cerca de 300 anos, alguns foram relatados vivendo muito mais. Eles podem se comunicar não verbalmente, e muitos membros desta ancestralidade usam uma rede micelial para trocar informações quimicamente com outros fungris em longas distâncias.
+Cogumelos humanoides, fungril podem ter aparência mais fúngica ou mais humana, e apresentam uma variedade de cores, de tons terrosos a exuberantes azuis, vermelhos, amarelos e púrpura. Eles possuem uma variedade de corpos, membros e rostos diferentes, sem um único formato em comum. Até mesmo sua altura varia de meros 60cm a impressionantes 2,1m. Embora a expectativa de vida de um fungril seja de 300 anos, há relatos de indivíduos que viveram muito mais do que isso. Fungris podem se comunicar não verbalmente e muitos usam uma rede micelial para trocar informações quimicamente uns com os outros a longas distâncias.
 
 ## CARACTERÍSTICAS DE ANCESTRALIDADE
 
-***Rede Fungri:*** Faça um **Teste de Instinto (12)** para usar sua rede micelial para falar com outros de sua ancestralidade. Em um sucesso, você pode se comunicar através de qualquer distância.
+***Conexão Fungril:*** faça um teste de **Instinto (12)** para conversar com outros membros de sua ancestralidade por meio da rede micelial. Em um sucesso, você pode se comunicar a qualquer distância.
 
-***Conexão com a Morte:*** Enquanto toca um cadáver que morreu recentemente, você pode **marcar uma Fadiga** para extrair uma memória do cadáver relacionada a uma emoção ou sensação específica de sua escolha.
+***Vínculo Mortal:*** enquanto estiver tocando um cadáver que tenha morrido recentemente, você pode **marcar 1 Ponto de Fadiga** para extrair dele uma memória relacionada a uma emoção ou sensação específica à sua escolha.

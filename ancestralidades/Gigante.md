@@ -1,9 +1,9 @@
-﻿# GIGANTE
+# GIGANTE
 
-Gigantes são humanoides imponentes com ombros largos, braços longos e de um a três olhos. Gigantes adultos variam de 2m a 2,6m de altura e são naturalmente musculosos, independentemente do tipo de corpo. Eles são facilmente reconhecidos por suas estruturas largas e braços e pescoços alongados. Embora possam ter até três olhos, todos os gigantes nascem sem nenhum e permanecem sem visão durante o primeiro ano de vida. Até que um gigante complete 10 anos e suas características se desenvolvam totalmente, a formação de seus olhos pode flutuar. Aqueles com um único olho são comumente conhecidos como ciclope. A vida média de um gigante é de cerca de 75 anos.
+Gigantes são humanoides descomunais, com braços longos, ombros largos e uma quantidade de olhos variando de um a três. Gigantes adultos têm entre 1,8m e 2,55m de altura e músculos naturalmente desenvolvidos, não importando o tipo físico. Sua estatura larga, braços e pescoços compridos torna fácil reconhecê-los. Embora possam ter até três olhos, todos os gigantes nascem sem nenhum e permanecem assim até um ano de idade. Seu aspecto físico se desenvolve por completo aos 10 anos de idade e, até lá, a formação dos olhos de um gigante pode variar. Quando têm um olho só, são comumente chamados de “ciclopes”. A expectativa de vida média de um gigante é de 75 anos.
 
 ## CARACTERÍSTICAS DE ANCESTRALIDADE
 
-***Resistência:*** Ganhe um espaço de Ponto de Vida adicional na criação do personagem.
+***Resistência:*** receba **1 Ponto de Vida** adicional durante a criação de personagem.
 
-***Alcance:*** Trate qualquer arma, habilidade, feitiço ou outra característica que tenha alcance de Melê como se tivesse alcance Muito Próximo em vez disso.
+***Alcance:*** trate qualquer arma, talento, magia ou outra habilidade com alcance corpo a corpo como se ela possuísse alcance **Muito Próximo**.

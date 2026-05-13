@@ -1,9 +1,9 @@
-﻿# PEQUENINO
+# PEQUENINO
 
-Pequeninos são pequenos humanoides com grandes pés peludos e orelhas arredondadas proeminentes. Em média, os pequeninos têm de 90cm a 1,2m de altura, e suas orelhas, nariz e pés são maiores em proporção ao resto do corpo. Membros desta ancestralidade vivem por cerca de 150 anos, e a aparência de um pequenino provavelmente permanecerá jovem mesmo conforme progridem da idade adulta para a velhice. Pequeninos são naturalmente sintonizados com os campos magnéticos do Reino Mortal, garantindo-lhes uma forte bússola interna. Eles também possuem sentidos aguçados de audição e olfato, e frequentemente podem detectar aqueles que lhes são familiares pelo som de seus movimentos.
+Pequeninos são humanoides baixos, com grandes pés peludos e orelhas arredondadas e proeminentes. Em média, medem entre 90cm e 1,2m, e têm nariz, orelhas e pés proporcionalmente maiores em relação ao resto do corpo. Membros desta ancestralidade vivem aproximadamente 150 anos e mantêm uma aparência jovial mesmo em idade adulta e avançada. Pequeninos são naturalmente ligados aos campos magnéticos do reino mortal, o que lhes fornece um poderoso senso de direção. Eles também possuem audição e olfato aguçados, podendo detectar frequentemente as pessoas que conhecem pelo som de seus movimentos.
 
 ## CARACTERÍSTICAS DE ANCESTRALIDADE
 
-***Portador da Sorte:*** No início de cada sessão, todos no seu grupo ganham uma Esperança.
+***Talismã da Sorte:*** no início de cada sessão, todos os membros de seu grupo recebem **1 Ponto de Esperança**.
 
-***Bússola Interna:*** Quando você rolar um 1 no seu Dado de Esperança, você pode rolá-lo novamente.
+***Senso de Direção:*** ao rolar 1 no Dado de Esperança, você pode rolá-lo novamente.
